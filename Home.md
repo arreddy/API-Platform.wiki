@@ -16,7 +16,7 @@ Welcome to the **API Management Platform** wiki! This is your comprehensive guid
 
 ### Architecture & Design
 - **[Architecture Overview](Architecture-Overview)** — Deep dive into components and data flow
-- **[Architecture Overview](Service-Topology)** — Detailed breakdown of each microservice
+- **[Service-Topology](Architecture Overview)** — Detailed breakdown of each microservice
 - **[Technology Stack](Technology-Stack)** — Languages, frameworks, and databases used
 
 ### Operations & Deployment
